@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sổ tay tiếng Hàn</title>
+<meta name="claude:search" content="Sổ tay ghi từ vựng và ngữ pháp tiếng Hàn. Thêm, sửa, tìm ghi chú, nghe phát âm, đánh dấu đã thuộc và ôn bằng flashcard. Giao diện như giấy ô vuông luyện viết Hangul.">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Gowun+Batang:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#16191f;--mute:#636c7a;--line:#e1e5ea;--g:#03a94d;--on:#fff;--hi:#e7f7ee;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111418;--card:#1b1f25;--ink:#edf0f3;--mute:#9da6b3;--line:#2e343d;--g:#2fd177;--on:#08210f;--hi:#163524;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#111418;--card:#1b1f25;--ink:#edf0f3;--mute:#9da6b3;--line:#2e343d;--g:#2fd177;--on:#08210f;--hi:#163524;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Be Vietnam Pro",sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:20px 16px 0}
+.wrap{max-width:760px;margin:auto}
+h1{font-size:22px;margin:0 0 12px}h1 b{color:var(--g)}
+main{max-width:760px;margin:auto;padding:16px 16px 48px}
+input,textarea,button,summary{font:inherit;color:inherit}
+input,textarea{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 14px}
+#q{border:2px solid var(--g);border-radius:28px;font-size:17px;padding:12px 20px;margin:0}
+button{cursor:pointer;border:1px solid var(--line);border-radius:20px;background:var(--card);padding:6px 14px}
+button[aria-pressed=true],.main{background:var(--g);border-color:var(--g);color:var(--on);font-weight:600}
+button:disabled{opacity:.5}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+#filter{gap:4px}#filter button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:8px 12px}
+#filter button[aria-pressed=true]{color:var(--g);border-bottom-color:var(--g)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stats div{background:var(--card);border-radius:12px;padding:10px;text-align:center;color:var(--mute)}
+.stats b{display:block;font-size:24px;color:var(--ink)}
+details{background:var(--card);border-radius:12px;padding:12px 14px;margin-top:12px}summary{cursor:pointer;font-weight:600;color:var(--g)}
+h2{font-size:16px;margin:22px 0 6px}
+article{background:var(--card);border-bottom:1px solid var(--line);padding:14px 16px;overflow-wrap:anywhere}
+h2+article{border-radius:12px 12px 0 0}article:last-child{border-radius:0 0 12px 12px}h2+article:last-child,#review article{border-radius:12px}
+.ko{font:700 23px "Gowun Batang",serif;margin-right:8px}
+.tag{font-size:12px;background:var(--hi);border-radius:6px;padding:2px 8px}
+p{margin:4px 0}.mute,.ex{color:var(--mute)}.ex{white-space:pre-wrap;border-left:3px solid var(--line);padding-left:10px}
+article button{font-size:13px;padding:3px 11px}
+#review article{text-align:center;margin-top:12px;border:2px solid var(--g)}#review .ko{display:block;font-size:40px;margin:16px 0}#review .ex{border:0}#review .row{justify-content:center}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:5;box-shadow:0 2px 12px #0000000d}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--card);z-index:10}
+.wrap,main{max-width:1040px}h1{font-size:19px;letter-spacing:-.2px}
+h1 b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--g);color:var(--on);margin-right:8px}
+#q{border-width:1px;border-radius:10px;font-size:16px;background:var(--bg)}
+button,details,.stats div{border-radius:8px}.stats div{border:1px solid var(--line);text-align:left;padding:12px 16px}
+details{border:1px solid var(--line)}article{border:1px solid var(--line);margin-bottom:-1px}
+h2{font-size:14px;color:var(--mute)}
+@media(min-width:860px){main{display:grid;grid-template-columns:320px 1fr;gap:0 28px;align-items:start}main>*{grid-column:1}#list{grid-column:2;grid-row:1/span 20}#list section:first-child h2{margin-top:0}#review{grid-column:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1><b>한</b> Sổ tay tiếng Hàn</h1>
+<input id="q" type="search" placeholder="Tìm tiếng Hàn, tiếng Việt, chủ đề" aria-label="Tìm">
+<div class="row" id="filter"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="vocab" aria-pressed="false">Từ vựng</button><button data-f="grammar" aria-pressed="false">Ngữ pháp</button></div>
+</div></header>
+<main>
+<div class="stats" id="stats"></div>
+<div class="row"><button class="main" id="start">Ôn flashcard</button><span class="mute" id="status">Đang mở sổ…</span></div>
+<div id="review"></div>
+<details id="form"><summary>+ Thêm hoặc sửa ghi chú</summary>
+<div class="row" id="type"><button data-t="vocab" aria-pressed="true">Từ vựng</button><button data-t="grammar" aria-pressed="false">Ngữ pháp</button></div>
+<input id="ko" lang="ko" aria-label="Tiếng Hàn">
+<input id="vi" aria-label="Nghĩa hoặc cách dùng">
+<input id="topic" list="topics" placeholder="Chủ đề, ví dụ: Ăn uống, TOPIK 1" aria-label="Chủ đề"><datalist id="topics"></datalist>
+<textarea id="ex" rows="2" aria-label="Ví dụ" placeholder="Ví dụ hoặc mẹo nhớ (không bắt buộc)"></textarea>
+<div class="row"><button class="main" id="save" disabled>Thêm ghi chú</button><button id="cancel" hidden>Huỷ sửa</button></div>
+</details>
+<div class="row" id="group"><span class="mute">Xếp theo</span><button data-g="topic" aria-pressed="true">Chủ đề</button><button data-g="level" aria-pressed="false">Mức nhớ</button><button data-g="day" aria-pressed="false">Ngày thêm</button></div>
+<details><summary>Sao lưu và khôi phục</summary>
+<p class="mute">Bấm “Tạo bản sao lưu”, rồi chép toàn bộ nội dung trong ô. Ở nơi khác, dán vào ô đó và bấm “Nhập”.</p>
+<textarea id="bk" rows="4" aria-label="Dữ liệu sao lưu"></textarea>
+<div class="row"><button id="out">Tạo bản sao lưu</button><button id="in">Nhập</button><span class="mute" id="bkmsg" role="status"></span></div></details>
+<div id="list"></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let notes=[],type='vocab',filter='all',group='topic',editing=null,col=null,card=null,ready=false;
+const KEY='korean-notes';
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function btn(text,fn){const b=el('button',text);b.onclick=fn;return b}
+function press(box,attr,val){box.querySelectorAll('['+attr+']').forEach(b=>b.setAttribute('aria-pressed',b.getAttribute(attr)===val))}
+function setType(t){type=t;press($('type'),'data-t',t);
+$('ko').placeholder=t==='vocab'?'Từ mới, ví dụ: 공부하다':'Mẫu ngữ pháp, ví dụ: -고 싶다';
+$('vi').placeholder=t==='vocab'?'Nghĩa tiếng Việt':'Ý nghĩa và cách dùng'}
+function speak(t){if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';u.rate=.85;speechSynthesis.speak(u)}
+async function write(id,data){
+try{
+if(col){data?await col.doc(id).set(data):await col.doc(id).delete()}
+else{const next=notes.filter(n=>n.id!==id);if(data)next.push({id,...data});localStorage.setItem(KEY,JSON.stringify(next));notes=next;render()}
+return true}catch(e){$('status').textContent='Chưa lưu được. Bạn thử lại nhé.';return false}}
+const data=n=>({type:n.type,ko:n.ko,vi:n.vi,ex:n.ex,topic:n.topic||'',level:lv(n),done:lv(n)===2,at:n.at});
+const lv=n=>n.level??(n.done?2:0),NAMES=['Mới','Đang nhớ','Đã thuộc'];
+const setLv=(n,l)=>write(n.id,{...data(n),level:l,done:l===2});
+function match(){const q=$('q').value.trim().toLowerCase();
+return notes.filter(n=>(filter==='all'||n.type===filter)&&(n.ko+' '+n.vi+' '+n.ex+' '+(n.topic||'')).toLowerCase().includes(q)).sort((a,b)=>b.at-a.at)}
+function item(n){const a=el('article'),r=el('div','','row'),l=lv(n);
+a.append(el('span',n.ko,'ko'),el('span',n.type==='vocab'?'Từ vựng':'Ngữ pháp','tag'),el('p',n.vi));if(n.ex)a.append(el('p',n.ex,'ex'));
+const del=btn('Xoá',()=>{if(del.dataset.sure){if(editing&&editing.id===n.id)reset();write(n.id,null)}else{del.dataset.sure=1;del.textContent='Bấm lần nữa để xoá'}});
+r.append(btn('Nghe',()=>speak(n.ko)),btn(NAMES[l]+(l===2?' ✓':''),()=>setLv(n,(l+1)%3)),btn('Sửa',()=>{editing=n;setType(n.type);for(const k of['ko','vi','ex','topic'])$(k).value=n[k]||'';$('save').textContent='Lưu thay đổi';$('cancel').hidden=false;$('form').open=true;$('ko').focus();$('form').scrollIntoView()}),del);
+a.append(r);return a}
+function render(){const L=$('list');L.textContent='';const m=match(),S=$('stats');S.textContent='';
+NAMES.forEach((name,i)=>{const d=el('div');d.append(el('b',String(notes.filter(n=>lv(n)===i).length)),name);S.append(d)});
+$('topics').textContent='';for(const t of new Set(notes.map(n=>n.topic).filter(Boolean))){const o=el('option');o.value=t;$('topics').append(o)}
+if(!m.length&&ready)L.append(el('p',notes.length?'Không có ghi chú nào khớp.':'Sổ còn trống. Mở khung “Thêm ghi chú” để bắt đầu.','mute'));
+const G=new Map();if(group==='level')NAMES.forEach(k=>G.set(k,[]));
+for(const n of m){const k=group==='topic'?n.topic||'Chưa có chủ đề':group==='level'?NAMES[lv(n)]:new Date(n.at).toLocaleDateString('vi-VN');if(!G.has(k))G.set(k,[]);G.get(k).push(n)}
+for(const[k,v]of G){if(!v.length)continue;const sec=el('section');sec.append(el('h2',k+' ('+v.length+')'),...v.map(item));L.append(sec)}}
+function reset(){editing=null;for(const k of['ko','vi','ex','topic'])$(k).value='';$('save').textContent='Thêm ghi chú';$('cancel').hidden=true}
+$('save').onclick=async()=>{const ko=$('ko').value.trim(),vi=$('vi').value.trim();
+if(!ko||!vi){$('status').textContent='Cần nhập cả tiếng Hàn và nghĩa.';return}
+$('save').disabled=true;
+const id=editing?editing.id:'n'+Date.now()+Math.random().toString(36).slice(2,6);
+if(await write(id,{type,ko,vi,ex:$('ex').value.trim(),topic:$('topic').value.trim(),level:editing?lv(editing):0,done:editing?lv(editing)===2:false,at:editing?editing.at:Date.now()})){reset();$('status').textContent='Đã lưu.'}
+$('save').disabled=false};
+$('cancel').onclick=reset;
+function review(){const R=$('review');R.textContent='';
+const pool=match().filter(n=>lv(n)<2),a=el('article');R.append(a);
+const close=()=>btn('Đóng',()=>R.textContent='');
+if(!pool.length){a.append(el('p','Không còn thẻ cần ôn trong mục này.'),close());return}
+const others=pool.filter(n=>!card||n.id!==card.id),set=others.length?others:pool,low=set.filter(n=>lv(n)===0),from=low.length&&Math.random()<.7?low:set;
+card=from[Math.floor(Math.random()*from.length)];
+const c=card,ans=el('div'),r=el('div','','row'),grade=el('div','','row');ans.hidden=grade.hidden=true;
+ans.append(el('p',c.vi));if(c.ex)ans.append(el('p',c.ex,'ex'));
+const mark=async l=>{if(await setLv(c,l)){c.level=l;review()}};
+grade.append(btn('Chưa nhớ',()=>mark(0)),btn('Nhớ rồi',()=>mark(Math.min(lv(c)+1,2))));
+r.append(btn('Lật thẻ',()=>ans.hidden=grade.hidden=false),btn('Nghe',()=>speak(c.ko)),close());
+a.append(el('span',c.ko,'ko'),ans,r,grade)}
+$('start').onclick=review;
+$('out').onclick=()=>{$('bk').value=JSON.stringify(notes.map(n=>({id:n.id,...data(n)})));$('bk').select();$('bkmsg').textContent=notes.length+' ghi chú. Hãy chép nội dung trong ô.'};
+$('in').onclick=async()=>{if(!ready)return;let list;try{list=JSON.parse($('bk').value);if(!Array.isArray(list))throw 0}catch(e){$('bkmsg').textContent='Nội dung dán vào không đúng định dạng.';return}
+let c=0;for(const n of list){if(!n||![n.id,n.ko,n.vi].every(v=>typeof v==='string'&&v)||n.id.includes('/'))continue;
+if(await write(n.id,data({...n,type:n.type==='grammar'?'grammar':'vocab',ex:String(n.ex||''),topic:String(n.topic||''),level:[0,1,2].includes(n.level)?n.level:0,at:+n.at||Date.now()})))c++}
+$('bkmsg').textContent='Đã nhập '+c+' ghi chú.'};
+$('q').oninput=render;
+$('type').onclick=e=>{if(e.target.dataset.t)setType(e.target.dataset.t)};
+$('filter').onclick=e=>{const f=e.target.dataset.f;if(f){filter=f;press($('filter'),'data-f',f);$('review').textContent='';render()}};
+$('group').onclick=e=>{const g=e.target.dataset.g;if(g){group=g;press($('group'),'data-g',g);render()}};
+setType('vocab');
+function open(msg){ready=true;$('save').disabled=false;$('status').textContent=msg;render()}
+(async()=>{
+try{
+const db=window.claude?await claude.use('db'):null,user=db?await claude.use('user'):null;
+if(user){const c=db.collection('data/users/'+await user.id());
+c.onSnapshot(s=>{notes=s.docs.map(d=>({id:d.id,...d.data()}));col=c;open('Ghi chú được lưu riêng cho tài khoản của bạn.')},()=>{$('status').textContent='Không tải được sổ. Bạn mở lại trang nhé.'});return}
+}catch(e){}
+try{notes=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+open('Ghi chú chỉ lưu trên trình duyệt này.')})();
+</script>
+</body>
+</html>
